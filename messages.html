@@ -1,32 +1,59 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Received Messages</title>
-    <link rel="stylesheet" href="style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Messages</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav>
-    <h2>My <span>Portfolio</span></h2>
-    <div class="links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-        <a href="messages.html">Messages</a>
-    </div>
-    <button id="themeBtn">☀ Light Mode</button>
-</nav>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="messages.html">Messages</a>
+  </nav>
 
-<main class="panel" style="max-width:900px;margin:60px auto;">
-    <h1>Received Messages</h1>
-    <div id="responses">Loading messages...</div>
-</main>
+  <main class="admin-container">
 
-<footer>© 2026 Surabhi Gupta</footer>
-<script src="script.js"></script>
+    <!-- Admin Login -->
+    <section id="loginSection">
+      <h1>Admin Login</h1>
+
+      <form id="loginForm">
+        <input type="text" id="username"
+          placeholder="Username" required>
+
+        <input type="password" id="password"
+          placeholder="Password" required>
+
+        <button type="submit">Login</button>
+        <p id="loginError"></p>
+      </form>
+    </section>
+
+    <!-- Dashboard: hidden before login -->
+    <section id="dashboard" style="display: none;">
+      <h1>Admin Dashboard</h1>
+
+      <p>Total Messages: <span id="totalMessages">0</span></p>
+
+      <input type="text" id="searchMessages"
+        placeholder="Search messages...">
+
+      <div id="responses"></div>
+
+      <button id="exportMessages">Export JSON</button>
+      <button id="clearMessages">Clear All</button>
+      <button id="logoutButton">Logout</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
