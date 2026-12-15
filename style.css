@@ -81,10 +81,11 @@ button {
   gap: 30px;
 }
 
+
 .hero-image img {
-  width: 200%;
-  max-width: 400px;
-  height: auto;
+  width: 500px;
+  height: 450px;
+  object-fit: contain;
 }
 
 
