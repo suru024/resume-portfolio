@@ -84,9 +84,9 @@ button {
 
 
 .hero-image img {
-  width: 550;
+  width: 850;
   max-width: 500px;
-  height: 500px;
+  height: 600px;
   object-fit: contain;
 }
 
