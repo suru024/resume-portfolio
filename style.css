@@ -82,16 +82,12 @@ button {
 }
 
 
+
 .hero-image img {
-  width: 800px;
+  width: 100%;
+  max-width: 500px;
   height: 450px;
   object-fit: contain;
-}
-.hero img {
-    width: 500%;
-    max-width: 400px;
-    height: 450px;
-    object-fit: contain;
 }
 
 .btn {
