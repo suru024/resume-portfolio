@@ -1,8 +1,10 @@
 
+
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Received Messages</title>
+    <title>Contact Me</title>
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
@@ -21,12 +23,21 @@
     <button id="themeBtn">☀ Light Mode</button>
 </nav>
 
-<main class="panel" style="max-width:900px;margin:60px auto;">
-    <h1>Received Messages</h1>
-    <div id="responses">Loading messages...</div>
+<main class="panel" style="max-width:700px;margin:60px auto;">
+    <h1>Contact Me</h1>
+
+    <form id="contactForm">
+        <input id="name" placeholder="Your Name" required>
+        <input id="email" type="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="status"></p>
 </main>
 
-<footer>© 2026 Your Name</footer>
+<footer>© 2026 Surabhi Gupta</footer>
 <script src="script.js"></script>
 </body>
 </html>
+
