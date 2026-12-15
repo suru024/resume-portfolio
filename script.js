@@ -3,35 +3,35 @@
 
 const form = document.getElementById("contactForm");
 
-form.addEventListener("submit", function(event) {
+if (form) {
+    form.addEventListener("submit", function(event) {
 
-    event.preventDefault();
+        event.preventDefault();
 
-    let responses = JSON.parse(
-        localStorage.getItem("messages") || "[]"
-    );
+        let responses = JSON.parse(
+            localStorage.getItem("messages") || "[]"
+        );
 
-    let newMessage = {
-        name: document.getElementById("name").value,
-        email: document.getElementById("email").value,
-        message: document.getElementById("message").value,
-        time: new Date().toLocaleString()
-    };
+        let newMessage = {
+            name: document.getElementById("name").value,
+            email: document.getElementById("email").value,
+            message: document.getElementById("message").value,
+            time: new Date().toLocaleString()
+        };
 
-    responses.push(newMessage);
+        responses.push(newMessage);
 
-    localStorage.setItem(
-        "messages",
-        JSON.stringify(responses)
-    );
+        localStorage.setItem(
+            "messages",
+            JSON.stringify(responses)
+        );
 
-    document.getElementById("status").textContent =
-        "Message sent successfully!";
+        document.getElementById("status").textContent =
+            "Message sent successfully!";
 
-    form.reset();
-
-    showMessages();
-});
+        form.reset();
+    });
+}
 
 
 // DISPLAY MESSAGES
@@ -43,6 +43,8 @@ function showMessages() {
     );
 
     let container = document.getElementById("responses");
+
+    if (!container) return;
 
     container.replaceChildren();
 
@@ -82,28 +84,32 @@ if (localStorage.getItem("theme") === "dark") {
     document.body.classList.add("dark");
 }
 
-function updateButton() {
+function updateTheme() {
+    if (!themeBtn) return;
+
     themeBtn.textContent =
         document.body.classList.contains("dark")
         ? "☾ Dark Mode"
         : "☀ Light Mode";
 }
 
-themeBtn.addEventListener("click", function() {
+if (themeBtn) {
+    themeBtn.addEventListener("click", function() {
 
-    document.body.classList.toggle("dark");
+        document.body.classList.toggle("dark");
 
-    let theme = document.body.classList.contains("dark")
-        ? "dark"
-        : "light";
+        let theme = document.body.classList.contains("dark")
+            ? "dark"
+            : "light";
 
-    localStorage.setItem("theme", theme);
+        localStorage.setItem("theme", theme);
 
-    updateButton();
-});
+        updateTheme();
+    });
+}
 
 
-// LOAD SAVED MESSAGES
+// LOAD PAGE FEATURES
 
-updateButton();
+updateTheme();
 showMessages();
