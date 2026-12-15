@@ -92,7 +92,7 @@ button {
 }
 
 .hero-image img {
-    width: 90%;
+    width: 40%;
     height: 60%;
     object-fit: contain;
     object-position: center;
