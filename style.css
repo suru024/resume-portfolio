@@ -87,10 +87,6 @@ button {
   height: auto;
 }
 
-.hero img {
-    width: 45%;
-    max-width: 400px;
-}
 
 .btn {
     display: inline-block;
