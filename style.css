@@ -82,9 +82,9 @@ button {
 }
 
 .hero-image {
-    width: 70%;
+    width: 100%;
     max-width: 750px;
-    height: 400px;
+    height: 600px;
     display: flex;
     justify-content: center;
     align-items: center;
