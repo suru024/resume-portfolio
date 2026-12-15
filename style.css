@@ -74,6 +74,18 @@ button {
     margin: 15px 0;
     line-height: 1.6;
 }
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
 
 .hero img {
     width: 45%;
