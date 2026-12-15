@@ -241,32 +241,6 @@ if (clearButton) {
 }
 
 
-// EXPORT MESSAGES AS JSON
-
-const exportButton = document.getElementById("exportMessages");
-
-if (exportButton) {
-  exportButton.addEventListener("click", function() {
-
-    const messages = JSON.parse(
-      localStorage.getItem("messages") || "[]"
-    );
-
-    const file = new Blob(
-      [JSON.stringify(messages, null, 2)],
-      { type: "application/json" }
-    );
-
-    const link = document.createElement("a");
-    link.href = URL.createObjectURL(file);
-    link.download = "messages.json";
-    link.click();
-
-    URL.revokeObjectURL(link.href);
-
-  });
-}
-
 
 // LOGOUT
 
